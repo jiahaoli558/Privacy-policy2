@@ -1,0 +1,63 @@
+# Privacy Policy
+
+**Effective Date: September 16, 2025**
+
+Thank you for using TravelDiary!
+TravelDiary is an application designed to help you easily record your travel journals and cherish your wonderful memories. We understand the importance of personal privacy and are committed to protecting your data security. This Privacy Policy explains how we collect, use, store, and protect your information.
+
+## 1. Information We Collect
+
+TravelDiary is a local-first application centered around user data. The information we collect is primarily provided by you while using the app:
+
+*   **Journal Content**: This includes the titles, text content, timestamps, and manually entered mood scores of the journals you create.
+*   **Media Files**: Photos and videos that you upload to your journals.
+*   **Location Information**: If you choose to record a location in your journal, we will collect the geographic coordinates (latitude and longitude) at the time you create the journal entry. This information is collected only when you grant explicit permission and actively record it.
+
+We do not automatically collect your personally identifiable information, such as your name, email address, or phone number.
+
+## 2. How We Use Your Information
+
+We use the information we collect solely for the following purposes:
+
+*   **To Provide Core Services**: To create, display, and manage your journal entries, including text, media, and location information.
+*   **Data Synchronization**: To sync your journal data across your authorized devices via your private iCloud database, ensuring you can access and manage your memories on different devices.
+*   **Mood Analysis**: To provide personalized mood trend analysis and visualizations based on your journal content and manually entered mood scores.
+*   **Map Display**: To display the locations of your recorded journals on a map.
+
+We will not use your data for advertising, marketing, or any other purpose unrelated to the core functionality of the application.
+
+## 3. Information Storage and Security
+
+All of your journal data (including text, photos, videos, and location information) is securely stored in the following locations:
+
+*   **Locally on Your Device**: All data is first stored on your device.
+*   **Your Private iCloud Database**: To enable data synchronization and backup, your data is securely stored in your personal private iCloud database via Apple's CloudKit service. This means that only you can access this data through your Apple ID. The TravelDiary application itself cannot directly access your iCloud account; all data transmission and storage are handled by Apple's secure infrastructure.
+
+We do not store any of your personal journal data on our servers. Since the data is stored in your private iCloud database, its security is guaranteed by Apple.
+
+## 4. Information Sharing
+
+TravelDiary does not share, sell, rent, or trade your personal journal data with any third parties. Your data belongs entirely to you and is stored in your personal iCloud account.
+
+## 5. User Rights
+
+Since your data is stored locally on your device and in your private iCloud database, you have full control over your data:
+
+*   **Access and Modification**: You can access, view, and modify your journal content at any time through the TravelDiary application.
+*   **Deletion**: You can delete your journal entries at any time through the TravelDiary application. Once deleted, the data will be removed from your device and your private iCloud database.
+*   **Data Export**: Currently, TravelDiary does not offer a direct data export feature. If you need to back up your data, you can do so by backing up your device via iCloud.
+
+## 6. Location Information
+
+If you choose to record a location in your journal, TravelDiary will request access to your location services. You can change or revoke this permission at any time in your device's "Settings." If you revoke permission, we will not be able to record new location information, but previously recorded location information will remain in your journals.
+
+## 7. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We encourage you to review this Privacy Policy periodically to stay informed of any changes. Your continued use of TravelDiary constitutes your agreement to the revised Privacy Policy.
+
+## 8. Contact Us
+
+If you have any questions or concerns about this Privacy Policy, please contact us at:
+
+*   **Developer**: jiahao li
+*   **Email**: gscassli@foxmail.com
